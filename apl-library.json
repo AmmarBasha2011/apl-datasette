@@ -1,0 +1,20 @@
+{
+  "name": "datasette",
+  "package": "datasette",
+  "version": "1.0.0",
+  "title": "مكتبة datasette — مكتبة datasette للغة APL للغة APL",
+  "description": "مكتبة datasette للغة APL. كلمات عربية للغة APL تلف حزمة datasette.",
+  "entry": "datasette_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datasette"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datasette"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datasette"
+}
