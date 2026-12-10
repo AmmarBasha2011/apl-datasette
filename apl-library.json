@@ -3,7 +3,7 @@
  "package": "datasette",
  "version": "1.0.0",
  "title": "مكتبة datasette للغة APL",
- "description": "مكتبة datasette للغة APL. كلمات عربية للغة APL تلف حزمة datasette.",
+ "description": "استكشاف البيانات ونشرها كموقع بأسماء عربية: إضافة القواعد وإعادة التوجيه.",
  "entry": "datasette_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
